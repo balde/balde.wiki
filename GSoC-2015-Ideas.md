@@ -8,7 +8,7 @@ Ideas coming from students are always welcome. Feel free to join us in #balde @ 
 * **Difficulty:** hard
 * **Required skills:** C, data structures, memory allocation
 
-The current implementation of the template engine supports basic conditional logic (``if``/``else``/``endif`` blocks), includes and some other cool feature, but loops aren't trivial to implement because the user needs a clean and easy way to declare iterables, allowing usage of custom types, with automatic allocation/cleanup of memory, etc.
+The current implementation of the template engine supports basic conditional logic (``if``/``else``/``endif`` blocks), includes and some other cool features, but loops aren't trivial to implement because the user needs a clean and easy way to declare iterables, allowing usage of custom types, with automatic allocation/cleanup of memory, etc.
 
 This idea requires the implementation of a generic data type, similar to GLib's GValue, but easier to declare/use in templates.
 
