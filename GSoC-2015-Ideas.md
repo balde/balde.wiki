@@ -1,6 +1,6 @@
 These are our ideas of projects for Google Summer of Code 2015
 
-Ideas coming from students are always welcome. Feel free to join us at #balde @ Freenode and suggest something new!
+Ideas coming from students are always welcome. Feel free to join us in #balde @ Freenode and suggest something new!
 
 
 ## Template engine: implement iterable types
