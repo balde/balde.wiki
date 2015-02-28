@@ -37,3 +37,11 @@ The current implementation returns HTTP errors as simple text/plain content, and
 * **Required skills:** C
 
 The current implementation just allows users to define custom code to run before each request received by the balde application. Users should be able to define custom code to run in all the phases of the application lifecycle: before and after application starting, before and after the handling of the request from the client and before and after sending the response to the client.
+
+
+## Windows support
+
+* **Difficulty:** medium
+* **Required skills:** C, autotools, Windows
+
+The usage of GLib makes it possible to run balde in Windows, but some stuff does not works out of the box. Some dependencies must be fixed to build in Windows, and we need scripts to create a Windows build infrastructure and an automatic installer, to be able to ship Windows installers for all our releases.
