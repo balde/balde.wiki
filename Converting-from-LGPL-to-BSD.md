@@ -170,3 +170,5 @@ This is a rough list of the functions that needs to be implemented:
 - ```g_uri_escape_string```
 - ```g_uri_unescape_string```
 - ```g_utf8_strdown```
+
+Also, tests must me ported from GLib test runner to [cmocka](http://cmocka.org/)
