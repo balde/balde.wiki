@@ -1,4 +1,4 @@
-So, I hate LGPL, and want to convert balde from LGPL to BSD 3 clause license.
+I want to convert balde from LGPL to BSD 3 clause license.
 
 Converting balde to BSD means stop using GLib and writing custom code that replaces it.
 
